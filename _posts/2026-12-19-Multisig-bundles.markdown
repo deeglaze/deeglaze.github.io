@@ -1,3 +1,10 @@
+---
+layout: post
+title: "Making sense of multiple signatures"
+date: 2026-12-19 12:43:00 PDT
+categories: musings standards cryptography
+---
+
 # Counting bundle signatures in Open Policy Agent
 
 I wanted to add multi-signature verification to bundles so I can do composite signatures ahead of any JOSE RFCs allow for that in a single signature.
