@@ -88,8 +88,9 @@ Well anyway, just put `signing:` configuration on all the bundles you expect to 
 
 ## Lessons learned
 
-Listen to Sophie.
+Listen to Sophie (I learned this years ago, but y'all should listen to Sophie).
 The construction I landed on is cumbersome, and necessarily so in order to maintain the guarantees I set out to maintain.
 Every new way to interpret a signature is a distinct signing algorithm—don't fool yourself into thinking otherwise, or you will give your signing envelope subtle bugs.
 
 Multiple signatures on an envelope should be for algorithm and key trust transitions (i.e., OR semantics), not composites (i.e., AND semantics).
+
